@@ -1,0 +1,8 @@
+# Virtual environment folders
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
